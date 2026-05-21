@@ -10,14 +10,6 @@ UG Academic Council website with:
 - Password: `admin123`
 
 
-## Run with Docker (Recommended)
-
-From project root:
-
-```bash
-docker compose up --build
-```
-
 Services:
 - Frontend: `http://localhost:3000`
 - Backend API: `http://127.0.0.1:8000`
